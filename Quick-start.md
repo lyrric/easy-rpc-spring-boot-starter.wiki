@@ -1,5 +1,4 @@
 Welcome to the easy-rpc-spring-boot-starter wiki!
-Welcome to the easy-rpc-spring-boot-starter wiki!
 
 1.写一个接口类充当rpc接口
 `public interface UserService {
